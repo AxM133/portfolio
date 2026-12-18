@@ -221,6 +221,17 @@ export const projects: Project[] = [
       github: 'https://github.com/AxM133/cinezone-react',
       demo: 'https://cinezone-react.vercel.app',
     },
+    images: [
+      {
+        src: '/projects/cinezone-react/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Результаты поиска «batman» в CineZone: сетка постеров фильмов с названиями и годами.',
+          en: 'CineZone search results for “batman”: a grid of movie posters with titles and years.',
+        },
+      },
+    ],
   },
   {
     slug: 'signy',
@@ -230,7 +241,7 @@ export const projects: Project[] = [
       ru: 'Многостраничный сайт сервиса электронных подписей по готовым макетам: тарифы, блог с фильтрами, FAQ, видео, формы с валидацией. Бэкенда нет, данные приходят из мока с задержкой.',
       en: 'A multi-page site for an e-signature service, built from ready designs: pricing, a blog with filters, FAQ, video, forms with validation. There is no backend. Data comes from a mock with a delay.',
     },
-    stack: ['React', 'TypeScript', 'React Router', 'React Query', 'React Hook Form', 'Zod', 'Tailwind CSS', 'Motion'],
+    stack: ['React', 'TypeScript', 'React Router', 'TanStack Query', 'React Hook Form', 'Zod', 'Tailwind CSS', 'Motion'],
     links: {
       github: 'https://github.com/AxM133/signy',
       demo: 'https://signy-ten.vercel.app',
@@ -260,6 +271,17 @@ export const projects: Project[] = [
       github: 'https://github.com/AxM133/inst-room',
       demo: 'https://inst-room-ts.vercel.app/',
     },
+    images: [
+      {
+        src: '/projects/inst-room/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Главная страница магазина инструмента: шапка с поиском, баннеры и подборки товаров.',
+          en: 'Home page of the tool store: a header with search, banners and product rows.',
+        },
+      },
+    ],
   },
   {
     slug: 'finsweet-agency',
@@ -269,11 +291,22 @@ export const projects: Project[] = [
       ru: 'Сайт IT-агентства по готовым макетам: 10 страниц, формы с валидацией, загрузка данных с кэшем из локального mock-API, анимации с учётом prefers-reduced-motion.',
       en: 'A website for an IT agency, built from ready designs: 10 pages, forms with validation, cached data loading from a local mock API, and animations that respect prefers-reduced-motion.',
     },
-    stack: ['React', 'TypeScript', 'Tailwind CSS', 'React Query', 'Zod', 'Motion'],
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'TanStack Query', 'Zod', 'Motion'],
     links: {
       github: 'https://github.com/AxM133/Finsweet-Agency',
       demo: 'https://finsweet-agency-one.vercel.app',
     },
+    images: [
+      {
+        src: '/projects/finsweet-agency/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Главная страница сайта агентства: заголовок «Transform Your Idea into Reality» и кнопка.',
+          en: 'Home page of the agency site: the title “Transform Your Idea into Reality” and a button.',
+        },
+      },
+    ],
   },
   {
     slug: 'gifts-merch',
@@ -288,6 +321,17 @@ export const projects: Project[] = [
       github: 'https://github.com/AxM133/gifts-merch',
       demo: 'https://gifts-merch-dusky.vercel.app',
     },
+    images: [
+      {
+        src: '/projects/gifts-merch/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Главная страница магазина подарков: баннер со скидкой и блок «Самое популярное».',
+          en: 'Home page of the gifts store: a discount banner and a block of popular items.',
+        },
+      },
+    ],
   },
   {
     slug: 'okey-post',
@@ -299,6 +343,17 @@ export const projects: Project[] = [
     },
     stack: ['React', 'Tailwind CSS', 'React Router', 'React Hook Form', 'Zustand', 'Axios'],
     links: { github: 'https://github.com/AxM133/Okey-Post' },
+    images: [
+      {
+        src: '/projects/okey-post/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Главная страница OkeyPost: заголовок про доставку из Великобритании и кнопка «Получить адрес в UK».',
+          en: 'Home page of OkeyPost: a title about delivery from the UK and a button to get a UK address.',
+        },
+      },
+    ],
   },
   {
     slug: 'master-build',
@@ -308,11 +363,22 @@ export const projects: Project[] = [
       ru: 'Сайт-магазин вымышленного производителя тротуарной плитки: каталог, калькулятор, заявка и обратный звонок. Пример структуры по Feature-Sliced Design.',
       en: 'A store site for a made-up paving tile maker: catalog, calculator, request form and callback form. An example of a Feature-Sliced Design structure.',
     },
-    stack: ['React', 'Tailwind CSS', 'React Query', 'React Router', 'Axios'],
+    stack: ['React', 'Tailwind CSS', 'TanStack Query', 'React Router', 'Axios'],
     links: {
       github: 'https://github.com/AxM133/Master-Build',
       demo: 'https://master-build-nine.vercel.app',
     },
+    images: [
+      {
+        src: '/projects/master-build/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Главная страница «Мастер Строй»: заголовок про тротуарную плитку и кнопки каталога и расчёта стоимости.',
+          en: 'Home page of Master Build: a title about paving tiles and buttons for the catalog and a price calculation.',
+        },
+      },
+    ],
   },
   {
     slug: 'dust-land',
@@ -327,6 +393,17 @@ export const projects: Project[] = [
       github: 'https://github.com/AxM133/dust-land',
       demo: 'https://dust-land-henna.vercel.app/',
     },
+    images: [
+      {
+        src: '/projects/dust-land/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Лендинг игры Dust Land: заголовок «Try to survive» и кнопка регистрации в бета-тесте.',
+          en: 'Dust Land game landing page: the title “Try to survive” and a beta sign-up button.',
+        },
+      },
+    ],
   },
   {
     slug: 'food-site',
@@ -341,6 +418,17 @@ export const projects: Project[] = [
       github: 'https://github.com/AxM133/food-site',
       demo: 'https://food-site-livid-nu.vercel.app',
     },
+    images: [
+      {
+        src: '/projects/food-site/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Главная страница сайта ресторана: фото интерьера и заголовок.',
+          en: 'Home page of the restaurant site: a photo of the interior and a title.',
+        },
+      },
+    ],
   },
   {
     slug: 'feather',
@@ -352,6 +440,17 @@ export const projects: Project[] = [
     },
     stack: ['React', 'Tailwind CSS', 'Vite'],
     links: { github: 'https://github.com/AxM133/feather' },
+    images: [
+      {
+        src: '/projects/feather/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Главная страница Feather: заголовок «Curated and Convenient» и фото комнаты.',
+          en: 'Home page of Feather: the title “Curated and Convenient” and a photo of a room.',
+        },
+      },
+    ],
   },
   {
     slug: 'funiro',
@@ -366,20 +465,17 @@ export const projects: Project[] = [
       github: 'https://github.com/AxM133/funiro',
       demo: 'https://funiro-five-gray.vercel.app',
     },
-  },
-  {
-    slug: 'jawelry-site',
-    title: 'AUREA',
-    kind: 'study',
-    description: {
-      ru: 'Лендинг ювелирного бренда по макету Figma: витрина, категории, бестселлеры, отзывы, подарочные карты, подписка.',
-      en: 'A landing page for a jewelry brand, built from a Figma design: showcase, categories, bestsellers, reviews, gift cards, subscription.',
-    },
-    stack: ['React', 'Tailwind CSS', 'Vite'],
-    links: {
-      github: 'https://github.com/AxM133/Jawelry-site',
-      demo: 'https://jawelry-site.vercel.app',
-    },
+    images: [
+      {
+        src: '/projects/funiro/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Главная страница Funiro: слайдер с диваном и заголовок «High-Quality Furniture Just For You».',
+          en: 'Home page of Funiro: a slider with a sofa and the title “High-Quality Furniture Just For You”.',
+        },
+      },
+    ],
   },
   {
     slug: 'oneflow',
@@ -398,6 +494,17 @@ export const projects: Project[] = [
       github: 'https://github.com/AxM133/oneflow',
       demo: 'https://oneflow-bay.vercel.app',
     },
+    images: [
+      {
+        src: '/projects/oneflow/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Главная страница Oneflow: заголовок «Work wonders» и две кнопки.',
+          en: 'Home page of Oneflow: the title “Work wonders” and two buttons.',
+        },
+      },
+    ],
   },
   {
     slug: 'createx-site',
@@ -416,6 +523,17 @@ export const projects: Project[] = [
       github: 'https://github.com/AxM133/Createx_site',
       demo: 'https://createx-theta.vercel.app',
     },
+    images: [
+      {
+        src: '/projects/createx-site/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Главная страница Createx: заголовок «Enjoy studying with Createx Online Courses».',
+          en: 'Home page of Createx: the title “Enjoy studying with Createx Online Courses”.',
+        },
+      },
+    ],
   },
   {
     slug: 'worktab',
@@ -434,5 +552,16 @@ export const projects: Project[] = [
       github: 'https://github.com/AxM133/WorkTab',
       demo: 'https://work-tab.vercel.app',
     },
+    images: [
+      {
+        src: '/projects/worktab/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Главная страница WorkTab: заголовок про услуги фрилансеров и строка поиска.',
+          en: 'Home page of WorkTab: a title about freelance services and a search field.',
+        },
+      },
+    ],
   },
 ]
