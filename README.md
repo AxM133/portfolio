@@ -23,7 +23,7 @@ public/
   favicon.svg          blue monogram "A"
   projects/<slug>/     screenshots of projects (copied from their repositories)
 src/
-  data/                all content: profile.ts, skills.ts, projects.ts
+  data/                all content: profile.ts, skills.ts, course.ts, projects.ts
   i18n/                RU and EN dictionaries (ru.ts, en.ts), language detection, context
   hooks/useTheme.ts    light/dark theme
   components/          one small component per block of the page
@@ -54,7 +54,7 @@ Open `src/data/projects.ts`, copy an object from the `projects` array and change
 }
 ```
 
-- Put real screenshots in `public/projects/<slug>/`, about 960 px wide, JPEG. Do not use design mockups.
+- Put real screenshots in `public/projects/<slug>/`, about 960 px wide, JPEG. Do not use design mockups. A screenshot of the live demo is fine.
 - Own projects go first in the array, study projects after them, team projects last.
 - Big cards at the top are in the `featuredProjects` array.
 - For team projects add `myPart` and say what exactly you did.
@@ -82,3 +82,7 @@ After the first deploy, `index.html` must contain the real site address in `og:u
 - **CV.** `public/Azim-CV.pdf` is a simple one-page CV made only from the facts in this site (no phone number). Replace it with your own file with the same name.
 - **No phone number and no contact form** on purpose. Contacts: email, Telegram, GitHub.
 - **Skills and texts** use only the facts about me. Nothing was added.
+- **Past, not present.** The Pixel internship is shown as a past job (August – September 2026). Nothing on the site says that I work there now.
+- **Course.** Skills learned only in the Alif Academy course are in a separate calm block with the label "Studied in the course". The section "What I learned in the course" has five short blocks. The fifth block (security, tests, tools) was built from the skills list.
+- **Project screenshots.** Study projects use screenshots of the live demos (1440×900, converted to 960 px JPEG). Projects without a demo were built locally just for the screenshot.
+- **Skipped on purpose.** AUREA (Jawelry-site): its repository has only a placeholder home page, so it is not on the site.
