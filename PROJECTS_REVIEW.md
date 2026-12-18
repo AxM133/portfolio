@@ -1,76 +1,76 @@
-# Projects review
+# Обзор проектов
 
-Notes for the site owner. Descriptions were written from each repository's README, `package.json`, source code and commit history. Please read the list "What to check yourself" below.
+Заметки для владельца сайта. Описания проектов написаны по README, `package.json`, коду и истории коммитов каждого репозитория. Список «Что проверить самому» ниже — главное.
 
-## Included
+## Включено
 
-Big cards:
+Крупные карточки:
 
-| Project | Source | Note |
+| Проект | Источник | Примечание |
 | --- | --- | --- |
-| ClassPulse | README, package.json and commits of the web app and of the VS Code extension | Link to the Marketplace. The GitHub repositories are private, so there is no GitHub link. |
-| cybersec.pixel.tj | Your description (no code on GitHub) | Label "Company project". No image. |
+| ClassPulse | README, package.json и коммиты веб-приложения и расширения VS Code | Ссылка на Marketplace. Репозитории на GitHub приватные, поэтому ссылки на GitHub нет. |
+| cybersec.pixel.tj | Ваше описание (кода на GitHub нет) | Подпись «Проект компании». Без картинки. |
 
-Grid, my own ideas first:
+Сетка, сначала собственные идеи:
 
-| Repository | Label | Image | Demo |
+| Репозиторий | Подпись | Картинка | Демо |
 | --- | --- | --- | --- |
-| Guess-How-Many---site | none | repo screenshot | yes |
-| site-todo | none | repo screenshot | yes |
-| Sorting-Visualizer | none | README screenshot | yes |
-| pixel-art-maker | none | README screenshot | yes |
-| cinezone-react | none | none | yes |
+| Guess-How-Many---site | нет | скриншот из репозитория | да |
+| site-todo | нет | скриншот из репозитория | да |
+| Sorting-Visualizer | нет | скриншот из README | да |
+| pixel-art-maker | нет | скриншот из README | да |
+| cinezone-react | нет | нет | да |
 
-Grid, built from designs and study projects:
+Сетка, вёрстка по макетам и учебные проекты:
 
-| Repository | Label | Image | Demo |
+| Репозиторий | Подпись | Картинка | Демо |
 | --- | --- | --- | --- |
-| signy | Built from a design | repo screenshot | yes |
-| inst-room | Built from a design | none | yes |
-| Finsweet-Agency | Study project | none | yes |
-| gifts-merch | Study project | none | yes |
-| Okey-Post | Study project | none | no |
-| Master-Build | Study project | none | yes |
-| dust-land | Study project | none | yes |
-| food-site | Study project | none | yes |
-| feather | Study project | none | no |
-| funiro | Study project | none | yes |
-| Jawelry-site | Study project | none | yes |
+| signy | Вёрстка по макету | скриншот из репозитория | да |
+| inst-room | Вёрстка по макету | нет | да |
+| Finsweet-Agency | Учебный проект | нет | да |
+| gifts-merch | Учебный проект | нет | да |
+| Okey-Post | Учебный проект | нет | нет |
+| Master-Build | Учебный проект | нет | да |
+| dust-land | Учебный проект | нет | да |
+| food-site | Учебный проект | нет | да |
+| feather | Учебный проект | нет | нет |
+| funiro | Учебный проект | нет | да |
+| Jawelry-site | Учебный проект | нет | да |
 
-Grid, team projects (the card says what my part was):
+Сетка, командные проекты (в карточке указано, что сделал я):
 
-| Repository | My part (from commits and the task list in the repo) | Demo |
+| Репозиторий | Моя часть (по коммитам и списку задач в репозитории) | Демо |
 | --- | --- | --- |
-| oneflow | project setup, header, footer, first sections | yes |
-| Createx_site | project setup, routing, header, footer, home page, courses page | yes |
-| WorkTab | home page, login and sign-up, personal account | yes |
+| oneflow | основа проекта, шапка, подвал, первые секции | да |
+| Createx_site | основа проекта, роутинг, шапка, подвал, главная, страница курсов | да |
+| WorkTab | главная страница, вход и регистрация, личный кабинет | да |
 
-Images are taken only from the repositories (real screenshots of the built projects). Design mockups from `design/` folders were **not** used. Cards without an image are plain text cards.
+Картинки взяты только из репозиториев (настоящие скриншоты собранных проектов). Макеты из папок `design/` **не** использовались. Карточки без картинки — обычные текстовые.
 
-## Skipped
+## Пропущено
 
-| Repository | Reason |
+| Репозиторий | Причина |
 | --- | --- |
-| calculator-site, pet-project, password-generator, Custom-home-page | Very small, no README, one to five commits. Look like first exercises. |
-| web-chat | No README, no demo, cannot confirm that it works. |
-| healthy_living_hero, acme_estates | Tiny static pages with almost no description. |
-| Social_Link_Profile, Contact-Form-Main, advice-generator | Frontend Mentor style challenges. Borderline: they have demos, but the idea and the design are not mine. Easy to add if you want them. |
-| Home-Page (browser extension), meditator (Expo app) | The repositories contain committed `node_modules` / build output. I could not confirm that they work, and there is no demo. Borderline: they may be worth cleaning up and adding. |
-| Log-Parser | A Node.js script, not a frontend project. Looks like a test assignment. |
-| Clipboard-cpp, Hash-sha1-gui, HashCalculator-sha1, TrashFile | C++ / C# study utilities with IDE folders in the repository. Not relevant for a frontend portfolio. |
-| Private repositories | Not public, not included (except ClassPulse, see above). |
-| Forks | None found. |
-| This portfolio repository | Service repository. |
+| calculator-site, pet-project, password-generator, Custom-home-page | Очень маленькие, без README, от одного до пяти коммитов. Похожи на первые упражнения. |
+| web-chat | Нет README и демо, нельзя подтвердить, что работает. |
+| healthy_living_hero, acme_estates | Маленькие статичные страницы почти без описания. |
+| Social_Link_Profile, Contact-Form-Main, advice-generator | Челленджи в стиле Frontend Mentor. Спорный случай: демо есть, но идея и дизайн не ваши. Легко добавить, если хотите. |
+| Home-Page (расширение для браузера), meditator (приложение Expo) | В репозиториях закоммичены `node_modules` и сборка. Работоспособность подтвердить не удалось, демо нет. Спорный случай: можно почистить и добавить. |
+| Log-Parser | Скрипт на Node.js, не фронтенд. Похож на тестовое задание. |
+| Clipboard-cpp, Hash-sha1-gui, HashCalculator-sha1, TrashFile | Учебные утилиты на C++ / C# с папками IDE в репозитории. Для фронтенд-портфолио не подходят. |
+| Приватные репозитории | Не публичные, не включены (кроме ClassPulse, см. выше). |
+| Форки | Не найдено. |
+| Репозиторий этого портфолио | Служебный. |
 
-## What to check yourself
+## Что проверить самому
 
-1. **ClassPulse GitHub link.** Both ClassPulse repositories are private, so a link would show "404" to visitors. If you make `class-pulse-exten` public, add `github: '…'` to the card in `src/data/projects.ts`. Do not forget to check the code for secrets first.
-2. **ClassPulse facts.** "Used in a real lesson" and "Supabase realtime" come from your own description. The "web dashboard for academy admins" line comes from the extension README and changelog. Check that you want to show it.
-3. **Guess the Sum.** The README says it is made for the donation box of alif academy. I wrote "for the donation box" and did not say that it was used in real life. Check the wording, and whether you want the alif academy name there.
-4. **"Study project, Alif Academy".** No repository says clearly that it is an Alif Academy course project, so the card label is only "Study project" (or "Built from a design"). If you know which projects belong to the course, change the labels in `src/data/projects.ts`.
-5. **Personal projects without a label** (TODO app, Sorting Visualizer, Pixel Art Maker, CineZone). I could not tell from the repositories whether they were your own idea or an exercise. Please check.
-6. **Team projects.** "My part" is based on commit authors and the task lists in the READMEs. Please check that it is complete and fair. Teammates are not named on purpose.
-7. **Okey-Post, WorkTab descriptions.** Short and general: the repositories have little text about what each page does. Check the lines about "pages with orders and parcels" and "works, orders, profiles, personal account".
-8. **Okey-Post and Feather have no demo link** in GitHub. Deploy them if you want a demo button.
-9. **Stack tags** come from `package.json`. Check that you can talk about each technology in an interview.
-10. **README claims I did not copy.** Some READMEs use strong words ("modern", "neon", "any log size"). The site uses plain facts only.
+1. **Ссылка на GitHub у ClassPulse.** Оба репозитория ClassPulse приватные, ссылка вела бы на 404. Если сделаете `class-pulse-exten` публичным, добавьте `github: '…'` в карточку в `src/data/projects.ts`. Сначала проверьте код на секреты.
+2. **Факты о ClassPulse.** «Использовался на реальном уроке» и «Supabase realtime» взяты из вашего описания. Строка про веб-кабинет администратора академии взята из README и changelog расширения. Решите, нужна ли она на сайте.
+3. **«Угадай сумму».** В README написано, что сайт сделан для коробки пожертвований alif academy. Я написал «для коробки пожертвований» и не утверждаю, что сайт использовали в реальности. Проверьте формулировку и хотите ли вы название alif academy в описании.
+4. **«Учебный проект, Alif Academy».** Ни один репозиторий прямо не говорит, что это проект курса Alif Academy, поэтому подпись только «Учебный проект» (или «Вёрстка по макету»). Если знаете, какие проекты с курса, поменяйте подписи в `src/data/projects.ts`.
+5. **Личные проекты без подписи** (TODO App, Sorting Visualizer, Pixel Art Maker, CineZone). По репозиториям не понять, ваша ли это идея или упражнение. Проверьте.
+6. **Командные проекты.** «Моя часть» основана на авторах коммитов и списках задач в README. Проверьте, что всё верно и ничего не пропущено. Участников команды по имени не называю намеренно.
+7. **Описания Okey-Post и WorkTab.** Короткие и общие: в репозиториях мало текста о том, что делает каждая страница. Проверьте строки про «страницы с заказами и посылками» и «каталог работ, заказы, профили, личный кабинет».
+8. **У Okey-Post и Feather нет ссылки на демо** на GitHub. Задеплойте их, если нужна кнопка «Демо».
+9. **Теги стека** взяты из `package.json`. Убедитесь, что сможете рассказать про каждую технологию на собеседовании.
+10. **Громкие фразы из README не копировал.** В некоторых README есть слова вроде «современный», «неон», «логи любого размера». На сайте только простые факты.
