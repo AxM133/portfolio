@@ -7,6 +7,7 @@ export const ru = {
     skills: 'Навыки',
     experience: 'Опыт',
     projects: 'Проекты',
+    course: 'Курс',
     education: 'Образование',
     contact: 'Контакты',
     menuOpen: 'Меню',
@@ -28,7 +29,15 @@ export const ru = {
     experience: 'Опыт',
     projects: 'Проекты',
     education: 'Образование',
+    course: 'Чему я научился на курсе',
     contact: 'Контакты',
+  },
+  skills: {
+    studied: 'Изучал на курсе',
+    studiedNote: 'Это я изучал на курсе Alif Academy. Практики с этим у меня меньше, чем с навыками выше.',
+  },
+  course: {
+    lead: 'Я проходил курс Frontend Pro в Alif Academy. Вот темы, которые мы разбирали.',
   },
   about: {
     languages: 'Языки',

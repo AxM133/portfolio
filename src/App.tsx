@@ -1,5 +1,6 @@
 import { About } from './components/About'
 import { Contact } from './components/Contact'
+import { Course } from './components/Course'
 import { Education } from './components/Education'
 import { Experience } from './components/Experience'
 import { Footer } from './components/Footer'
@@ -28,6 +29,7 @@ export default function App() {
         <Experience />
         <Projects />
         <Education />
+        <Course />
         <Contact />
       </main>
       <Footer />

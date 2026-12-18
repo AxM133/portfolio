@@ -9,6 +9,7 @@ export const en: Dict = {
     skills: 'Skills',
     experience: 'Experience',
     projects: 'Projects',
+    course: 'Course',
     education: 'Education',
     contact: 'Contact',
     menuOpen: 'Menu',
@@ -30,7 +31,15 @@ export const en: Dict = {
     experience: 'Experience',
     projects: 'Projects',
     education: 'Education',
+    course: 'What I learned in the course',
     contact: 'Contact',
+  },
+  skills: {
+    studied: 'Studied in the course',
+    studiedNote: 'I studied this in the Alif Academy course. I have less practice with it than with the skills above.',
+  },
+  course: {
+    lead: 'I took the Frontend Pro course at Alif Academy. These are the topics we covered.',
   },
   about: {
     languages: 'Languages',

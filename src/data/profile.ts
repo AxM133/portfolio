@@ -13,8 +13,8 @@ export const profile = {
 }
 
 export const heroText: Localized = {
-  ru: 'Делаю сайты и веб-приложения на React и TypeScript. Сейчас стажируюсь в Pixel и ищу позицию junior frontend.',
-  en: 'I build websites and web apps with React and TypeScript. I am an intern at Pixel now. I am looking for a junior frontend job.',
+  ru: 'Делаю сайты и веб-приложения на React и TypeScript. Ищу позицию junior frontend.',
+  en: 'I build websites and web apps with React and TypeScript. I am looking for a junior frontend job.',
 }
 
 export const aboutParagraphs: Localized[] = [
@@ -23,8 +23,8 @@ export const aboutParagraphs: Localized[] = [
     en: 'My name is Azim. I live in Dushanbe. I studied Information Systems and Technologies at RTU MIREA. Then I finished the Frontend Pro course at Alif Academy.',
   },
   {
-    ru: 'Сейчас я стажёр в Pixel. Там я сделал сайт на WordPress с кастомной темой, а интерактивные части написал на чистом JavaScript и CSS.',
-    en: 'Now I am an intern at Pixel. There I built a WordPress site with a custom theme. I wrote the interactive parts in plain JavaScript and CSS.',
+    ru: 'В августе – сентябре 2026 я проходил стажировку в Pixel. Там я сделал сайт на WordPress с кастомной темой, а интерактивные части написал на чистом JavaScript и CSS.',
+    en: 'In August and September 2026 I did an internship at Pixel. There I built a WordPress site with a custom theme. I wrote the interactive parts in plain JavaScript and CSS.',
   },
   {
     ru: 'Мой главный проект — ClassPulse. Студенты отмечают статус, а преподаватель видит прогресс группы. Его использовали на реальном уроке.',
@@ -56,7 +56,7 @@ export const experience = [
     company: 'Pixel',
     url: 'https://pixel.tj',
     role: { ru: 'Frontend Developer Intern', en: 'Frontend Developer Intern' } satisfies Localized,
-    period: { ru: 'с августа 2026', en: 'since August 2026' } satisfies Localized,
+    period: { ru: 'август – сентябрь 2026', en: 'August – September 2026' } satisfies Localized,
     about: {
       ru: 'IT-компания в Душанбе: системная интеграция, разработка ПО, кибербезопасность.',
       en: 'IT company in Dushanbe: system integration, software development, cybersecurity.',
@@ -90,7 +90,7 @@ export const education = [
   {
     school: { ru: 'Alif Academy, Душанбе', en: 'Alif Academy, Dushanbe' } satisfies Localized,
     degree: { ru: 'Курс Frontend Pro', en: 'Frontend Pro course' } satisfies Localized,
-    period: { ru: 'Окончил в декабре 2026', en: 'Finished in December 2026' } satisfies Localized,
+    period: { ru: 'С 13 сентября 2026, окончил в декабре 2026', en: 'From 13 September 2026, finished in December 2026' } satisfies Localized,
     details: {
       ru: 'JavaScript, React, hooks, роутинг, context, формы, REST, авторизация, TypeScript, основы веб-безопасности.',
       en: 'JavaScript, React, hooks, routing, context, forms, REST, authorization, TypeScript, web security basics.',

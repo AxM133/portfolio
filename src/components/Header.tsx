@@ -5,7 +5,7 @@ import type { Lang } from '../i18n'
 import { Container } from './Container'
 import { CloseIcon, MenuIcon, MoonIcon, SunIcon } from './icons'
 
-const sections = ['about', 'skills', 'experience', 'projects', 'education', 'contact'] as const
+const sections = ['about', 'skills', 'experience', 'projects', 'education', 'course', 'contact'] as const
 
 const iconButton =
   'inline-flex h-10 w-10 items-center justify-center rounded-md border border-line text-fg transition-colors duration-150 hover:border-accent hover:text-accent'
