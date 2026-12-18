@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Azim — Frontend Developer</title>
+    <meta
+      name="description"
+      content="Azim, junior frontend developer from Dushanbe. React, TypeScript and Tailwind CSS. Projects, experience and contacts."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Azim — Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Junior frontend developer from Dushanbe. React, TypeScript and Tailwind CSS."
+    />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:image" content="__SITE_URL__/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Azim — Junior Frontend Developer, Dushanbe" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Sets the theme before the first paint, so the page does not flash. -->
+    <script>
+      try {
+        var saved = localStorage.getItem('theme')
+        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+        document.documentElement.classList.toggle('dark', dark)
+      } catch (e) {
+        document.documentElement.classList.toggle('dark', matchMedia('(prefers-color-scheme: dark)').matches)
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding: 1rem; font-family: sans-serif">
+        Azim — Junior Frontend Developer, Dushanbe. Please turn on JavaScript to see this page. GitHub:
+        https://github.com/AxM133
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
