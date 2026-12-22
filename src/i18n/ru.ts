@@ -66,7 +66,7 @@ export const ru = {
     github: 'GitHub',
   },
   footer: {
-    rights: 'Азим',
+    rights: 'Азим Хасанов',
   },
 }
 

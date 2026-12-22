@@ -68,6 +68,6 @@ export const en: Dict = {
     github: 'GitHub',
   },
   footer: {
-    rights: 'Azim',
+    rights: 'Azim Khasanov',
   },
 }

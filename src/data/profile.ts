@@ -3,7 +3,7 @@ import type { Localized } from '../i18n'
 // Everything about me. Edit the text here, not in the components.
 
 export const profile = {
-  name: 'Azim',
+  name: 'Azim Khasanov',
   role: 'Junior Frontend Developer',
   location: { ru: 'Душанбе, Таджикистан', en: 'Dushanbe, Tajikistan' } satisfies Localized,
   email: 'azim90900@gmail.com',
@@ -19,8 +19,8 @@ export const heroText: Localized = {
 
 export const aboutParagraphs: Localized[] = [
   {
-    ru: 'Меня зовут Азим, я живу в Душанбе. Учился на информационных системах и технологиях в РТУ МИРЭА, потом окончил курс Frontend Pro в Alif Academy.',
-    en: 'My name is Azim. I live in Dushanbe. I studied Information Systems and Technologies at RTU MIREA. Then I finished the Frontend Pro course at Alif Academy.',
+    ru: 'Меня зовут Азим Хасанов, я живу в Душанбе. Учился на информационных системах и технологиях в РТУ МИРЭА, потом окончил курс Frontend Pro в Alif Academy.',
+    en: 'My name is Azim Khasanov. I live in Dushanbe. I studied Information Systems and Technologies at RTU MIREA. Then I finished the Frontend Pro course at Alif Academy.',
   },
   {
     ru: 'В августе – сентябре 2026 я проходил стажировку в Pixel. Там я сделал сайт на WordPress с кастомной темой, а интерактивные части написал на чистом JavaScript и CSS.',

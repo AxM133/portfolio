@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { profile } from '../data/profile'
 import { useTheme } from '../hooks/useTheme'
 import { useLang } from '../i18n/LanguageContext'
 import type { Lang } from '../i18n'
@@ -40,7 +41,7 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-line bg-bg">
       <Container className="flex h-16 items-center justify-between gap-4">
         <a href="#top" className="text-lg font-semibold tracking-tight">
-          Azim
+          {profile.name}
         </a>
 
         <nav aria-label={t.nav.label} className="hidden items-center gap-6 lg:flex">

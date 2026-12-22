@@ -1,4 +1,4 @@
-# Portfolio — Azim
+# Portfolio — Azim Khasanov
 
 One-page portfolio site: Junior Frontend Developer, Dushanbe. Russian and English, light and dark theme.
 
@@ -18,10 +18,11 @@ npm run lint      # ESLint
 
 ```
 public/
-  Azim-CV.pdf          CV for the "Download CV" button (replace with your own file)
+  Azim-CV.pdf          CV for the "Download CV" button (made from cv/cv.html)
   og.png               image for link previews (1200×630)
   favicon.svg          blue monogram "A"
   projects/<slug>/     screenshots of projects (copied from their repositories)
+cv/cv.html             source of the CV: run npm install, open in Chrome, Print → Save as PDF
 src/
   data/                all content: profile.ts, skills.ts, course.ts, projects.ts
   i18n/                RU and EN dictionaries (ru.ts, en.ts), language detection, context

@@ -564,4 +564,62 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: 'shoppe',
+    title: 'Shoppe',
+    kind: 'team',
+    description: {
+      ru: 'Интернет-магазин украшений, сделан командой. Бэкенда нет: корзина, отзывы и комментарии хранятся в браузере.',
+      en: 'An online jewelry store built by a team. There is no backend: the cart, reviews and comments are saved in the browser.',
+    },
+    myPart: {
+      ru: 'Главная страница, каталог с поиском, фильтрами и сортировкой, страница товара с отзывами, корзина, оформление заказа и блог с комментариями.',
+      en: 'The home page, the catalog with search, filters and sorting, the product page with reviews, the cart, the checkout, and the blog with comments.',
+    },
+    stack: ['React', 'React Router', 'Tailwind CSS', 'Framer Motion'],
+    links: {
+      github: 'https://github.com/Shukrull101/shoppe',
+      demo: 'https://shoppe-lesson.vercel.app',
+    },
+    images: [
+      {
+        src: '/projects/shoppe/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Главная страница магазина Shoppe: слайдер с серьгами и кнопка «View product».',
+          en: 'Home page of the Shoppe store: a slider with earrings and a View product button.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'golobe',
+    title: 'Golobe',
+    kind: 'team',
+    description: {
+      ru: 'Сайт о путешествиях (перелёты и отели), сделан командой. Бэкенда нет: аккаунты хранятся в браузере, бронирования в кабинете демонстрационные.',
+      en: 'A travel website (flights and stays) built by a team. There is no backend: accounts are saved in the browser, and the bookings in the account are demo data.',
+    },
+    myPart: {
+      ru: 'Логика регистрации, входа и восстановления пароля, личный кабинет (профиль, история бронирований, карты, скачивание билета в PNG), доработки шапки и подвала.',
+      en: 'Sign-up, login and password recovery logic, the personal account (profile, booking history, cards, ticket download as PNG), and changes to the header and footer.',
+    },
+    stack: ['React', 'React Router', 'Context API', 'CSS Modules'],
+    links: {
+      github: 'https://github.com/Shukrull101/golobe',
+      demo: 'https://golobe-flight.vercel.app',
+    },
+    images: [
+      {
+        src: '/projects/golobe/cover.jpg',
+        width: 960,
+        height: 600,
+        alt: {
+          ru: 'Личный кабинет Golobe: обложка профиля, имя пользователя и вкладки аккаунта.',
+          en: 'The Golobe personal account: a profile cover, the user name and account tabs.',
+        },
+      },
+    ],
+  },
 ]
